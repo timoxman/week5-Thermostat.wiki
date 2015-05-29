@@ -17,7 +17,7 @@ The project this week is to create a simple interface for a digital thermostat, 
 * Wednesday
   * API's, AJAX, Asynchronous transactions (Stage 5)
 * Thursday
-  * ???
+  * HTML and CSS
 * Friday
   * Weekend Challenge release
   * Retrospective
@@ -40,15 +40,27 @@ The project this week is to create a simple interface for a digital thermostat, 
 * To get started learning JavaScript please work through the [JavaScript & Jasmine Pill](../pills/javascript&JasminePill.md).
 * You now may wish to spend some further time learning some more JavaScript syntax. Have a look at the links at the bottom of this page, spend some time on this but not too long. The best way to learn is to give it a go rather than stepping through endless tutorials.
 
+***
+
 ## Stage 2 - Using Javascript to build a "back end"
 * Split the specification given above into those that are specific to the thermostat "engine", focus on those first.
 * Use the specification above to help you plan your Jasmine expectations.
 * Using the knowledge learnt in stage 1 you should be able to use TDD to build a set of functions which allow you to create an instance of a thermometer and create methods to interact with it.
 * Try out your functions using the Google Console.
 
+Resources
+---------
+* https://jquery.com/
+* https://learn.jquery.com/
+* http://jasmine.github.io/
+
+***
+
 ## Stage 3 - Building the interface
 * Build a static [HTML](https://github.com/makersacademy/course/blob/master/pills/html.md) page to display your Thermometer on.
 * Add Javascript to your web page to allow it to interact with your engine.  (need here to get you started - maybe another pill on JavaScript in the browser)
+
+***
 
 ## Stage 4 - Using jQuery - write less, do more!
 jQuery is a framework used extensively within Javascript it provides a set of functions (writtem in Javascript) which makes it easier to do stuff. In particular it can be used for:
@@ -64,7 +76,13 @@ Some of these tasks if written in native Javascript would need to be different d
 
 See: https://github.com/tansaku/ThermostatBDD for a working example of using both JasmineJQuery fixtures and JQuery's document.ready in combination.
 
-  * Test driven development of the front end?
+  * Test driven development of the front end? (not sure of instructions to do this?)
+
+Resources
+---------
+  * https://github.com/velesin/jasmine-jquery
+
+***
 
 ## Stage 5 - Connecting to an existing API
 Wouldn't it be good if before setting your thermometer's temperature, you knew what the weather was like outside and then you could set the thermometers interface appropriately?
@@ -76,8 +94,12 @@ Luckily there are some API's which can provide us with this information. Such as
 * Use a jQuery AJAX call to get the weather information from this page and display it to the user.
 * You may wish to add further functionality to the screen so that the user can enter there current city and the weather provided is for that specific city.
 
+***
+
 ## Stage 6 - You got style
 * Style your thermostat using [CSS](https://github.com/makersacademy/course/blob/master/pills/css.md).  Go to town and make it look beautiful! - Is this learning important at this stage?
+
+***
 
 ## Stage 7
 There is an issue with your thermometer interface, if you close your browser and reopen it, it forgets what settings you had. It has no persistency. Over the last couple of weeks how have we managed to retain persistency in our applications with Sinatra?
@@ -91,12 +113,5 @@ Resources
 See the video overview of Ajax for how to talk to a remote API with JQuery: https://www.youtube.com/watch?v=QDsrErWpizI
 
 
-***
 
-Resources
----------
 
-* https://jquery.com/
-* https://learn.jquery.com/
-* http://jasmine.github.io/
-* https://github.com/velesin/jasmine-jquery
