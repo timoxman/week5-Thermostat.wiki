@@ -1,4 +1,4 @@
-# JavaScript: Thermostat interface
+# JavaScript: Thermostat Interface
 
 This week we're looking at JavaScript, a very important language, since it is the only language that runs natively in client browsers.  It can also run on the server side, but as the de-facto client language it is hugely important.  Designed in 10 days in the 1990's by Brendan Eich since "if I didn't design it in less than 10 days, something much worse than JavaScript would have happened", JavaScript is a somewhat quirky language that combines various elements from different existing languages, and has both great power and some dangerous pitfalls.
 
@@ -6,11 +6,11 @@ Do check out the [Learning Objectives for this week](learning_objectives.md)
 
 The project this week is to create a simple interface for a digital thermostat, using JavaScript, jQuery and Jasmine.
 
-## This weeks lectures
+## This weeks lectures (tjo - lets have some idea about what will be taught.. this can be complimented by extra subjects picked up in the bytes)
 
 * Monday
   * Introduction to JavaScript (Stages 1-3)
-  * Javascript functions and Scope.
+  * Javascript functions and Scope.- (to - day 1 or 2.?)
   * Google Console
 * Tuesday
   * Introduction to jQuery (Stage 4)
@@ -40,14 +40,6 @@ The project this week is to create a simple interface for a digital thermostat, 
 * To get started learning JavaScript please work through the [JavaScript & Jasmine Pill](../pills/javascript&JasminePill.md).
 * You now may wish to spend some further time learning some more JavaScript syntax. Have a look at the links at the bottom of this page, spend some time on this but not too long. The best way to learn is to give it a go rather than stepping through endless tutorials.
 
-***
-
-## Stage 2 - Using Javascript to build a "back end"
-* Split the specification given above into those that are specific to the thermostat "engine", focus on those first.
-* Use the specification above to help you plan your Jasmine expectations.
-* Using the knowledge learnt in stage 1 you should be able to use TDD to build a set of functions which allow you to create an instance of a thermometer and create methods to interact with it.
-* Try out your functions using the Google Console.
-
 Resources
 ---------
 * https://jquery.com/
@@ -56,9 +48,17 @@ Resources
 
 ***
 
+## Stage 2 - Using Javascript to build a "back end"
+* Split the specification given above into those that are specific to the thermostat "engine", focus on those first.
+* Use the specification above to help you plan your Jasmine expectations.
+* Using the knowledge learnt in stage 1 you should be able to use TDD to build a set of functions which allow you to create an instance of a thermometer and create functions to interact with it.
+* Once built, try out your functions using the Google Console.
+
+***
+
 ## Stage 3 - Building the interface
 * Build a static [HTML](https://github.com/makersacademy/course/blob/master/pills/html.md) page to display your Thermometer on.
-* Add Javascript to your web page to allow it to interact with your engine.  (need here to get you started - maybe another pill on JavaScript in the browser)
+* Add Javascript to your web page to allow it to interact with your engine.  (to - need something here to get you started - maybe another pill on JavaScript in the browser)
 
 ***
 
@@ -69,7 +69,7 @@ jQuery is a framework used extensively within Javascript it provides a set of fu
   * make AJAX calls. (more about that later)
 Some of these tasks if written in native Javascript would need to be different depending on the browser you were using. jQuery takes away these cross browser compatibility issues. As the jQuery strapline says: write less, do more!
 * Lets amend our HTML page to utilise the power of jQuery.
-  * Let's get an [introduction to jQuery] (new pill? - or include a short list of resources)
+  * Let's get an [introduction to jQuery] (tjo - new pill? - or include a short list of resources)
   * To use jQuery you either need to download a local copy of jQuery or you need a jQuery CDN in the HTML file. We should use a jQuery CDN. You'll find this on the internet.
   * Create a separate file in your project called `custom.js`- the HTML will need to know about this file in the similar way to it knows about the CDN.
   * Amend your functions written in native javascript to do the same thing but utilising jQuery.
@@ -111,7 +111,6 @@ Storing the thermostat settings allows us to ensure that user commands are not l
 Resources
 ---------
 See the video overview of Ajax for how to talk to a remote API with JQuery: https://www.youtube.com/watch?v=QDsrErWpizI
-
 
 
 
