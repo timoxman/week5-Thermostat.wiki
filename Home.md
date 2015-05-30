@@ -11,7 +11,7 @@ The project this week is to create a simple interface for a digital thermostat, 
 
 * Monday
   * Introduction to JavaScript (Stages 1-3)
-  * Javascript functions and Scope.- (to - day 1 or 2.?)
+  * Javascript functions and Scope.- (tjo - day 1 or 2.?)
   * Google Console
 * Tuesday
   * Introduction to jQuery (Stage 4)
@@ -59,7 +59,7 @@ Resources
 
 ## Stage 3 - Building the interface
 * Build a static [HTML](https://github.com/makersacademy/course/blob/master/pills/html.md) page to display your Thermometer on.
-* Add Javascript to your web page to allow it to interact with your engine.  (to - need something here to get you started - maybe another pill on JavaScript in the browser)
+* Add Javascript to your web page to allow it to interact with your engine.  (tjo - need something here to get you started - maybe another pill on JavaScript in the browser)
 
 ***
 
@@ -98,7 +98,7 @@ Luckily there are some API's which can provide us with this information. Such as
 ***
 
 ## Stage 6 - You got style
-* Style your thermostat using [CSS](https://github.com/makersacademy/course/blob/master/pills/css.md).  Go to town and make it look beautiful! - Is this learning important at this stage?
+* Style your thermostat using [CSS](https://github.com/makersacademy/course/blob/master/pills/css.md).  Go to town and make it look beautiful! - (tjo - Is this learning important at this stage?)
 
 ***
 
