@@ -6,7 +6,8 @@ Do check out the [Learning Objectives for this week](learning_objectives.md)
 
 The project this week is to create a simple interface for a digital thermostat, using JavaScript, jQuery and Jasmine.
 
-## This weeks lectures (tjo - lets have some idea about what will be taught.. this can be complimented by extra subjects picked up in the bytes)
+## This weeks lectures
+(tjo - lets have some idea about what will be taught.. this can be complimented by extra subjects picked up in the bytes)
 
 * Monday
   * Introduction to JavaScript (Stages 1-3)
