@@ -12,7 +12,7 @@ The project this week is to create a simple interface for a digital thermostat, 
 * Monday
   * Introduction to JavaScript (Stages 1-3)
   * Javascript functions and Scope.- (tjo - day 1 or 2.?)
-  * Google Console
+  * Chrome Console
 * Tuesday
   * Introduction to jQuery (Stage 4)
 * Wednesday
@@ -53,7 +53,7 @@ Resources
 * Split the specification given above into those that are specific to the thermostat "engine", focus on those first.
 * Use the specification above to help you plan your Jasmine expectations.
 * Using the knowledge learnt in stage 1 you should be able to use TDD to build a set of functions which allow you to create an instance of a thermometer and create functions to interact with it.
-* Once built, try out your functions using the Google Console.
+* Once built, try out your functions using the Chrome Console.
 
 ***
 
@@ -107,11 +107,11 @@ There is an issue with your thermometer interface, if you close your browser and
 
 Storing the thermostat settings allows us to ensure that user commands are not lost and getting the current temperature allows us to display that information to the user and to decide whether to turn the heating on
 
-* Create a remote API that the thermostat can talk to. (hint, you can build your own server to provide a temperature API)
+* Create a remote API that the thermostat can talk to. (hint: you can build your own server to provide a temperature API) (tjo - not sure of sentence here?)
+* To store the temperature more permanently, you should set up a Sinatra server to act as an API, then use it to store the current temperature, and retrieve it on page refresh. For example, after every change, the thermostat could make a POST request to localhost:4567/temperature_change, with the new temperature.  On page refresh, the thermostat could make a JQuery getJSON request to localhost:4567/temperature_get to find the remembered status.
 
 Resources
 ---------
 See the video overview of Ajax for how to talk to a remote API with JQuery: https://www.youtube.com/watch?v=QDsrErWpizI
-
 
 
