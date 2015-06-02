@@ -69,6 +69,7 @@ jQuery is a framework used extensively within Javascript it provides a set of fu
   * handle events. eg. button presses, page loads.
   * make AJAX calls. (more about that later)
 Some of these tasks if written in native Javascript would need to be different depending on the browser you were using. jQuery takes away these cross browser compatibility issues. As the jQuery strapline says: write less, do more!
+
 * Lets amend our HTML page to utilise the power of jQuery.
   * Let's get an [introduction to jQuery] (tjo - new pill? - or include a short list of resources)
   * To use jQuery you either need to download a local copy of jQuery or you need a jQuery CDN in the HTML file. We should use a jQuery CDN. You'll find this on the internet.
