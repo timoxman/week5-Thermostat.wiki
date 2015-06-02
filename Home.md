@@ -64,7 +64,7 @@ Resources
 ***
 
 ## Stage 4 - Using jQuery - write less, do more!
-jQuery is a framework used extensively within Javascript it provides a set of functions (writtem in Javascript) which makes it easier to do stuff. In particular it can be used for:
+jQuery is a framework used extensively within Javascript it provides a set of functions (written in Javascript) which makes it easier to do stuff. In particular it can be used for:
   * manipulating the [DOM](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model)
   * handle events. eg. button presses, page loads.
   * make AJAX calls. (more about that later)
@@ -73,11 +73,11 @@ Some of these tasks if written in native Javascript would need to be different d
   * Let's get an [introduction to jQuery] (tjo - new pill? - or include a short list of resources)
   * To use jQuery you either need to download a local copy of jQuery or you need a jQuery CDN in the HTML file. We should use a jQuery CDN. You'll find this on the internet.
   * Create a separate file in your project called `custom.js`- the HTML will need to know about this file in the similar way to it knows about the CDN.
-  * Amend your functions written in native javascript to do the same thing but utilising jQuery.
+  * Amend your functions written in native javascript to do the same thing but utilising jQuery, the jQuery should be written in the `custom.js` file
 
 See: https://github.com/tansaku/ThermostatBDD for a working example of using both JasmineJQuery fixtures and JQuery's document.ready in combination.
 
-  * Test driven development of the front end? (not sure of instructions to do this?)
+  * Test driven development of the front end? (tjo - not sure of instructions to do this?)
 
 Resources
 ---------
@@ -113,5 +113,4 @@ Storing the thermostat settings allows us to ensure that user commands are not l
 Resources
 ---------
 See the video overview of Ajax for how to talk to a remote API with JQuery: https://www.youtube.com/watch?v=QDsrErWpizI
-
 
